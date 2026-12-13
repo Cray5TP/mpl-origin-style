@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "originstyle"
+version = "0.1.0"
+description = "Make matplotlib figures look like publication-ready OriginLab graphs in one line."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["matplotlib>=3.5", "numpy"]
+authors = [{name = "Cray5TP"}]
+keywords = ["matplotlib", "origin", "plotting", "publication", "journal", "style"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.urls]
+Homepage = "https://github.com/Cray5TP/mpl-origin-style"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["originstyle"]
+
+[tool.setuptools.package-data]
+originstyle = ["*.mplstyle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,75 @@
+{
+  "matplotlib": "3.11.2",
+  "python": "3.12.8",
+  "os": "Windows-11-10.0.26300-SP0",
+  "date": "2026-12-13",
+  "rcparams_changed": 33,
+  "lines_by_hand": 33,
+  "lines_with_originstyle": 2,
+  "check_at_3p3in": {
+    "default": {
+      "xrd": {
+        "font": 16
+      },
+      "uvvis": {
+        "font": 18
+      },
+      "iv": {
+        "font": 18,
+        "linewidth": 1
+      },
+      "tauc": {
+        "font": 20
+      }
+    },
+    "origin": {
+      "xrd": {},
+      "uvvis": {},
+      "iv": {},
+      "tauc": {}
+    }
+  },
+  "flagged_figures_default": 4,
+  "flagged_figures_origin": 0,
+  "default_min_font_pt_at_3p3in": 5.16,
+  "bad_figure": {
+    "problems_planted": 4,
+    "kinds_caught": [
+      "font",
+      "linewidth",
+      "rainbow",
+      "units"
+    ],
+    "issues_total": 18,
+    "by_kind": {
+      "font": 14,
+      "units": 2,
+      "linewidth": 1,
+      "rainbow": 1
+    },
+    "caught": 4
+  },
+  "import_apply_ms": {
+    "median": 6.2,
+    "min": 4.7,
+    "max": 13.9,
+    "runs": 15,
+    "all": [
+      6.2221000116551295,
+      6.154599992441945,
+      8.506800004397519,
+      6.798499991418794,
+      6.597500003408641,
+      4.7368999948957935,
+      6.7949999938718975,
+      6.733299989718944,
+      5.737500003306195,
+      5.489100003615022,
+      5.756000013207085,
+      6.125200001406483,
+      5.720900007872842,
+      5.422299989731982,
+      13.898500008508563
+    ]
+  }
+}

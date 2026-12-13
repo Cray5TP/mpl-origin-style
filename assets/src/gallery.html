@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:960px;height:540px;padding:34px 40px;display:grid;grid-template-columns:1fr 330px;gap:36px;align-items:center}
+.pic{position:relative;z-index:2;height:472px;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--line)}
+.pic img{max-width:92%;max-height:92%}
+h3{font:800 34px/1.1 Inter;letter-spacing:-.03em;margin:14px 0 12px}
+.code{font:500 14px/1.6 'JetBrains Mono';color:var(--text-secondary);padding:14px 16px;white-space:pre}
+.code b{color:var(--haiku);font-weight:500}
+.dots{display:flex;gap:8px;margin-top:22px}
+.dots i{width:28px;height:5px;border-radius:3px;background:var(--line)}
+</style></head><body><div class="frame">
+<div class="pic"><img id="im"></div>
+<div><div class="eyebrow" id="no"></div><h3 id="ti"></h3><div class="card code" id="co"></div><div class="dots" id="dots"></div></div>
+</div>
+<script>
+const S=[["xrd","Stacked XRD","originstyle.stack(axes)"],["uvvis","UV-Vis spectra","legend without frame"],["iv","I–V curve","inward ticks, all four sides"],["tauc","Tauc plot","E_g by linear extrapolation"],["bars","Bar + error bars","Arial 8 pt, 600 dpi export"]];
+const D=2.0;
+document.getElementById('dots').innerHTML=S.map(()=>"<i></i>").join("");
+function render(t){
+  const k=Math.floor(t/D)%S.length, p=(t%D)/D, s=S[k];
+  document.getElementById('im').src=`gen/origin_${s[0]}.png`;
+  document.querySelector('.pic').style.opacity=Math.min(1,p*8,(1-p)*8+0.2);
+  document.getElementById('no').textContent=`example ${k+1} / ${S.length} · synthetic data`;
+  document.getElementById('ti').textContent=s[1];
+  document.getElementById('co').innerHTML=`import originstyle\n<b>originstyle.use()</b>\n# ${s[2]}`;
+  document.querySelectorAll('.dots i').forEach((d,i)=>d.style.background=i==k?'var(--haiku)':'var(--line)');
+}
+render(0);
+</script></body></html>

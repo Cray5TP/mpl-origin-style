@@ -1,0 +1,43 @@
+# OriginLab-like publication style. Sizes assume the figure is printed at its real size.
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, Liberation Sans, DejaVu Sans
+font.size: 8
+axes.labelsize: 9
+axes.titlesize: 9
+axes.linewidth: 0.8
+axes.grid: False
+axes.axisbelow: False
+axes.formatter.use_mathtext: True
+axes.prop_cycle: cycler('color', ['000000', 'e41a1c', '1f3fff', '1a9a1a', 'e600e6', '000080', '808000', 'ff8c00', '00a6a6', '7f3f00'])
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.size: 4
+ytick.major.size: 4
+xtick.minor.size: 2
+ytick.minor.size: 2
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.minor.width: 0.6
+ytick.minor.width: 0.6
+xtick.labelsize: 8
+ytick.labelsize: 8
+lines.linewidth: 1.2
+lines.markersize: 4
+lines.markeredgewidth: 0.8
+patch.linewidth: 0.8
+errorbar.capsize: 3
+legend.frameon: False
+legend.fontsize: 8
+mathtext.default: regular
+figure.figsize: 3.3, 2.6
+figure.dpi: 150
+savefig.dpi: 600
+savefig.bbox: tight
+savefig.pad_inches: 0.05
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
