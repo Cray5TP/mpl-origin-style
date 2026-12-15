@@ -21,9 +21,13 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/before_after.png" alt="같은 그래프 4개를 기본 matplotlib과 originstyle로 그린 비교, 둘 다 폭 3.3 in" width="100%"></p>
-
 <p align="center"><img src="assets/gallery.gif" alt="예제 갤러리: 적층 XRD, UV-Vis, I-V, Tauc plot, 오차 막대 막대그래프" width="88%"></p>
+
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+
+같은 합성 데이터 그래프 4개를 기본 matplotlib(왼쪽)과 `originstyle.use()` 적용 후(오른쪽)로 3.3 in 단 폭에 그렸어요. `python analysis/bench.py && python analysis/before_after.py`로 다시 만들어요.
 
 ## 🤔 왜 만들었나요
 

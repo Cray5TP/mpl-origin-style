@@ -21,9 +21,13 @@
 
 <p align="center"><a href="#-install">🚀 Install</a> · <a href="#-results">📊 Results</a> · <a href="#%EF%B8%8F-how-it-works">⚙️ How it works</a> · <a href="README.ko.md">🇰🇷 한국어</a></p>
 
-<p align="center"><img src="assets/before_after.png" alt="The same four plots in default matplotlib and with originstyle, both 3.3 in wide" width="100%"></p>
-
 <p align="center"><img src="assets/gallery.gif" alt="Example gallery: stacked XRD, UV-Vis, I-V, Tauc plot, bar chart with error bars" width="88%"></p>
+
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+The same four synthetic plots, default matplotlib on the left and after `originstyle.use()` on the right, both at 3.3 in column width. Regenerate with `python analysis/bench.py && python analysis/before_after.py`.
 
 ## 🤔 Why
 
