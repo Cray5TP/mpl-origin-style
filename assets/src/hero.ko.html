@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css">
+<style>
+.frame{width:1280px;height:640px;padding:64px 72px;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+h1{font:800 64px/1.02 Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.015em;margin:22px 0 20px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--opus),var(--haiku));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 21px/1.45 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-secondary);max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.stat{padding:36px 36px 30px;position:relative}
+.stat .big{font:700 92px/1 'JetBrains Mono','Pretendard Variable','Noto Sans KR';letter-spacing:-.04em;margin:14px 0 10px}
+.stat .lbl{font:500 18px/1.4 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-primary)}
+.stat .note{font:400 14px/1.5 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-secondary);margin-top:6px}
+.bars{margin-top:26px;display:grid;gap:10px}
+.bar{height:14px;border-radius:4px}
+.row{display:flex;justify-content:space-between;font:500 13px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-secondary);margin-bottom:5px}
+.row b{color:var(--text-primary);font-weight:500}
+.badge{position:absolute;top:22px;right:22px;font:600 12px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:#0b0c0e;background:var(--haiku);padding:5px 9px;border-radius:6px}
+</style><style>body{word-break:keep-all}</style></head><body><div class="frame">
+<div>
+  <div class="eyebrow">pip install · originstyle</div>
+  <h1>Origin 스타일 그래프를<br><em>한 줄</em>로.</h1>
+  <p class="sub">matplotlib에 테두리 축, 안쪽 눈금, Arial, 논문 크기, 인쇄 점검을 한 번에 적용해요. Origin 라이선스는 필요 없어요. 합성 예제 그래프 4개로 측정했어요.</p>
+  <div class="chips">
+    <span class="chip"><span class="dot" style="background:var(--opus)"></span>use() <small>스타일</small></span>
+    <span class="chip"><span class="dot" style="background:var(--sonnet)"></span>stack() <small>XRD 패널</small></span>
+    <span class="chip"><span class="dot" style="background:var(--haiku)"></span>export() <small>600 dpi</small></span>
+    <span class="chip"><span class="dot" style="background:var(--fable)"></span>check() <small>인쇄 점검</small></span>
+  </div>
+</div>
+<div class="card stat">
+  <span class="badge">MEASURED</span>
+  <div class="eyebrow">호출 한 번으로 바뀌는 rcParams</div>
+  <div class="big">33</div>
+  <div class="lbl"><span class="mono">originstyle.use()</span>가 적용하는 설정</div>
+  <div class="bars">
+    <div><div class="row"><span>직접 작성</span><b>33줄</b></div><div class="bar" style="background:var(--sonnet);width:100%"></div></div>
+    <div><div class="row"><span>originstyle 사용</span><b>2줄</b></div><div class="bar" style="background:var(--opus);width:6%"></div></div>
+  </div>
+  <div class="note">matplotlib 3.11.2 · Python 3.12.8 · 재현: <span class="mono" style="color:var(--text-primary)">python analysis/bench.py</span></div>
+</div>
+</div></body></html>

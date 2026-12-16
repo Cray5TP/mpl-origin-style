@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="한 줄로 Origin 스타일 그래프. 한 번의 호출로 rcParams 33개 적용, 실측." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="한 줄로 Origin 스타일 그래프. 한 번의 호출로 rcParams 33개 적용, 실측." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -25,7 +25,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="전후 비교" width="100%"></p>
 
 같은 합성 데이터 그래프 4개를 기본 matplotlib(왼쪽)과 `originstyle.use()` 적용 후(오른쪽)로 3.3 in 단 폭에 그렸어요. `python analysis/bench.py && python analysis/before_after.py`로 다시 만들어요.
 
@@ -76,11 +76,11 @@ Windows 11 PC 한 대, Python 3.12.8, matplotlib 3.11.2, 2026-12-13에 쟀어요
 - 패키지 import와 스타일 적용은 중앙값 **6.2 ms**예요(matplotlib는 이미 import한 상태).
 
 <table><tr>
-<td width="50%"><img src="assets/fig1-check-issues.png" alt="그림 1 check 이슈"><br><sub><b>그림 1</b> 그래프별 <code>check(width=3.3)</code> 이슈 수: 기본 matplotlib 16–20건, originstyle 0건.</sub></td>
-<td width="50%"><img src="assets/fig2-bad-figure.png" alt="그림 2 문제 그림"><br><sub><b>그림 2</b> 망가뜨린 그림에서 4가지 유형을 모두 찾음(글자 14, 단위 2, 선 1, 컬러맵 1).</sub></td>
+<td width="50%"><img src="assets/fig1-check-issues.ko.png" alt="그림 1 check 이슈"><br><sub><b>그림 1</b> 그래프별 <code>check(width=3.3)</code> 이슈 수: 기본 matplotlib 16–20건, originstyle 0건.</sub></td>
+<td width="50%"><img src="assets/fig2-bad-figure.ko.png" alt="그림 2 문제 그림"><br><sub><b>그림 2</b> 망가뜨린 그림에서 4가지 유형을 모두 찾음(글자 14, 단위 2, 선 1, 컬러맵 1).</sub></td>
 </tr><tr>
-<td><img src="assets/fig3-lines.png" alt="그림 3 코드 줄 수"><br><sub><b>그림 3</b> 설정 줄 수: 직접 33줄, originstyle 2줄.</sub></td>
-<td><img src="assets/fig4-time.png" alt="그림 4 import 시간"><br><sub><b>그림 4</b> 새 인터프리터 15번의 import + <code>use()</code> 시간, 중앙값 6.2 ms.</sub></td>
+<td><img src="assets/fig3-lines.ko.png" alt="그림 3 코드 줄 수"><br><sub><b>그림 3</b> 설정 줄 수: 직접 33줄, originstyle 2줄.</sub></td>
+<td><img src="assets/fig4-time.ko.png" alt="그림 4 import 시간"><br><sub><b>그림 4</b> 새 인터프리터 15번의 import + <code>use()</code> 시간, 중앙값 6.2 ms.</sub></td>
 </tr></table>
 
 이 그림들도 `originstyle`로 그렸어요. 예제 데이터는 전부 합성이에요.
